@@ -22,7 +22,7 @@ spec:
             image: docker-registry.svc.toolforge.org/toolforge-python313-sssd-base:latest
             command: [
               "/data/project/anticompositebot/AntiCompositeBot/venv/bin/python3",
-              "/data/project/anticompositebot/AntiCompositeBot/src/essayassesment.py"
+              "/data/project/anticompositebot/AntiCompositeBot/src/essayassessment.py"
             ]
             workingDir: /data/project/anticompositebot
             env:
