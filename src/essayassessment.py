@@ -18,7 +18,7 @@ from typing import Optional, Tuple, Iterator, Iterable, cast, Dict, Union
 __version__ = "1.1"
 
 logger = utils.getInitLogger(
-    "essayassesment", level="VERBOSE", filename="essayimpact.log"
+    "essayassessment", level="VERBOSE", filename="essayimpact.log"
 )
 
 site = pywikibot.Site("en", "wikipedia")
@@ -245,7 +245,7 @@ def write_table(text: str) -> None:
     utils.save_page(
         text=text,
         page=page,
-        summary=f"Updating assesment table (Bot) (EssayImpact {__version__}",
+        summary=f"Updating assessment table (Bot) (EssayImpact {__version__}",
         minor=False,
         bot=False,
     )
@@ -256,7 +256,7 @@ def write_data_page(text: str) -> None:
     utils.save_page(
         text=text,
         page=page,
-        summary=f"Updating assesment data (Bot) (EssayImpact {__version__}",
+        summary=f"Updating assessment data (Bot) (EssayImpact {__version__}",
         minor=False,
         bot=False,
     )

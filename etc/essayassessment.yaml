@@ -2,9 +2,9 @@
 apiVersion: batch/v1
 kind: CronJob
 metadata:
-  name: anticompositebot.essayimpact
+  name: essayassessment
   labels:
-    name: anticompositebot.essayimpact
+    name: essayassessment
     toolforge: tool
 spec:
   schedule: "45 1 */14 * *"
@@ -18,7 +18,7 @@ spec:
             toolforge: tool
         spec:
           containers:
-          - name: essayimpact
+          - name: essayassessment
             image: docker-registry.svc.toolforge.org/toolforge-python313-sssd-base:latest
             command: [
               "/data/project/anticompositebot/AntiCompositeBot/venv/bin/python3",
